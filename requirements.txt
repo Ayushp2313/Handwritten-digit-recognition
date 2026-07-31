@@ -1,0 +1,9 @@
+tensorflow
+streamlit
+opencv-python
+numpy
+pandas
+plotly
+pillow
+matplotlib
+streamlit-drawable-canvas
